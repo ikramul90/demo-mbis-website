@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complain | Moulvibazar Islamic School</title>
+  <meta name="description" content="Moulvibazar Islamic School: quality education with Islamic values in Moulvibazar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12zM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3 21l2-5a9 9 0 1 1 3 3z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 21v-8h3l1-4h-4V7c0-1 .5-2 2-2h2V2h-3c-3 0-5 2-5 5v2H7v4h3v8"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></symbol>
+</svg>
+
+<!-- 1. TOP BAR: notice ticker, email, number, social -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="ticker">
+      <strong class="ticker__label">Notice</strong>
+      <div class="ticker__window"><ul class="ticker__track" data-ticker lang="bn">
+        <li><a href="notice.html?n=0">19 Nov · বার্ষিক পরীক্ষা–২০২৬ এর রুটিন প্রকাশ</a></li>
+        <li><a href="notice.html?n=1">19 Nov · হিফজুল কুরআন ও আবাসিক বিভাগ | বন্ধের নোটিশ</a></li>
+        <li><a href="notice.html?n=2">16 Nov · বার্ষিক পরীক্ষা-২০২৬ সংক্রান্ত নোটিশ</a></li>
+        <li><a href="notice.html?n=3">12 Nov · জেনারেল বিভাগ | আর্ট ও সংগীত ক্লাস স্থগিতকরণ</a></li>
+        <li><a href="notice.html?n=4">01 Nov · ২০২৭ শিক্ষাবর্ষে ভর্তি বিজ্ঞপ্তি ও শূন্য আসনের তালিকা</a></li>
+      </ul></div>
+    </div>
+    <div class="topbar__contact">
+      <a href="mailto:moulvibazarislamicschool@gmail.com"><svg class="icon"><use href="#i-mail"/></svg><span>moulvibazarislamicschool@gmail.com</span></a>
+      <span><svg class="icon"><use href="#i-phone"/></svg>489510</span>
+      <span class="social" aria-label="Follow us">
+        <a href="https://wa.me/message/4FFVX5A4W7GQA1" aria-label="WhatsApp"><svg class="icon"><use href="#i-chat"/></svg></a>
+        <a href="https://www.facebook.com/share/16U3xcjZcY/" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- 2. HEADER: logo, call us, portals -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html">
+      <img src="https://mbis-edu.com/uploads/school_content/logo/1760447237-68924039668ee4b0572462!mbis-edu.jpg" alt="Moulvibazar Islamic School">
+    </a>
+    <a class="call" href="tel:01927333310">
+      <span class="call__icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+      <span><small>Call Us</small><strong>01927333310</strong></span>
+    </a>
+    <div class="header__actions">
+      <!-- Sign-in stays on the school's secure system. Do not collect passwords here. -->
+      <a class="btn btn--outline" href="https://mbis-edu.com/site/userlogin">Students</a>
+      <a class="btn btn--primary" href="https://mbis-edu.com/site/login">Teachers Login</a>
+    </div>
+  </div>
+</header>
+
+<!-- 3. NAVIGATION -->
+<nav class="nav" aria-label="Main">
+  <div class="container">
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="burger"></span>Menu</button>
+    <ul class="nav__menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-sub">
+        <button type="button" aria-expanded="false">About Us <span aria-hidden="true">▾</span></button>
+        <ul class="sub">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="principals-message.html">Principal's Message</a></li>
+        </ul>
+      </li>
+      <li><a href="admission.html">Online Admission</a></li>
+      <li><a href="result.html">Result</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="teachers.html">Teachers</a></li>
+      <li><a href="complain.html" aria-current="page">Complain</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a class="nav__app" href="https://apps.allsoftit.com/mbis-edu-app.zip">Mobile App</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<div class="banner"><div class="container"><h1 data-title>Complain</h1><nav aria-label="Breadcrumb"><a href="index.html">Home</a> / <span data-title>Complain</span></nav></div></div>
+<section class="section"><div class="container narrow"><p class="lead">Tell us what happened. Include the class, date and any detail that will help us follow up.</p><form class="form" data-demo><div class="fields"><p class="field"><label for="name">Name <b aria-hidden="true">*</b></label><input id="name" name="name" type="text" required ></p><p class="field"><label for="email">Email</label><input id="email" name="email" type="email" ></p><p class="field"><label for="contact">Contact No. <b aria-hidden="true">*</b></label><input id="contact" name="contact" type="tel" required ></p><p class="field field--wide"><label for="description">Description <b aria-hidden="true">*</b></label><textarea id="description" name="description" rows="5" required ></textarea></p><div class="field field--wide"><label for="captcha">Verification code <b aria-hidden="true">*</b></label><div class="captcha"><span>CAPTCHA image from server</span><input id="captcha" name="captcha" required autocomplete="off"></div></div></div><button class="btn btn--accent">Submit</button><p class="status" role="status" hidden></p></form></div></section>
+</main>
+
+<!-- 10. FOOTER: notices, links, social, feedback -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <section>
+      <h2>Notice</h2>
+      <ul class="notices" data-notices lang="bn"></ul>
+    </section>
+    <section>
+      <h2>Links</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="tutorials.html">Video Tutorials</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Follow Us</h2>
+      <div class="social social--lg">
+        <a href="https://wa.me/message/4FFVX5A4W7GQA1" aria-label="WhatsApp"><svg class="icon"><use href="#i-chat"/></svg></a>
+        <a href="https://www.facebook.com/share/16U3xcjZcY/" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+      </div>
+    </section>
+    <section>
+      <h2>Feedback</h2>
+      <a class="btn btn--accent" href="complain.html">Complain</a>
+    </section>
+  </div>
+
+  <!-- 11. CONTACT STRIP + QR -->
+  <div class="container contactbar">
+    <a href="tel:01927333310"><svg class="icon"><use href="#i-phone"/></svg><span><small>Contact</small>01927333310</span></a>
+    <a href="mailto:moulvibazarislamicschool@gmail.com"><svg class="icon"><use href="#i-mail"/></svg><span><small>Email Us</small>moulvibazarislamicschool@gmail.com</span></a>
+    <div><svg class="icon"><use href="#i-pin"/></svg><span><small>Address</small>288 East Girjapara, Moulvibazar-3200</span></div>
+    <img class="qr" src="https://mbis-edu.com/uploads/school_content/qrcode/site_qr.png" alt="QR code for the school website" loading="lazy">
+  </div>
+  <p class="footer__copy">© <span data-year>2026</span> Moulvibazar Islamic School</p>
+</footer>
+
+<!-- 12. FLOATING TOOLS: back to top, help center -->
+<div class="fab">
+  <button class="fab__top" type="button" aria-label="Back to top" hidden><svg class="icon"><use href="#i-up"/></svg></button>
+  <button class="btn btn--secondary fab__help" type="button" aria-haspopup="dialog">🎧 Help Center</button>
+</div>
+
+<dialog class="help" aria-labelledby="help-title">
+  <div class="help__head">
+    <h2 id="help-title">Help Center</h2>
+    <form method="dialog"><button class="help__close" aria-label="Close">×</button></form>
+  </div>
+  <p lang="bn">কোনো সহায়তা প্রয়োজন? টিউটোরিয়াল ভিডিও দেখুন</p>
+  <a class="btn btn--primary" href="tutorials.html">🎬 Video Tutorials</a>
+  <details>
+    <summary>📞 Contact Support (9 AM – 9 PM BD)</summary>
+    <ul class="support" data-support></ul>
+  </details>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
